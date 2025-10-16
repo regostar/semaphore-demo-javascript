@@ -1,1 +1,4 @@
-hi
+This is an in class assignment / task
+To create a new text file called 
+"test1.txt" in my branch
+user_reddysrujana_se_inclass_newfile
